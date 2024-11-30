@@ -33,3 +33,13 @@ A AppBar inclui um botão de voltar (IconButton) que permite retornar à tela pr
 Cada item do grid (CharacterItem) é estilizado com bordas arredondadas e exibe uma imagem a partir de uma URL. O componente também é envolvido por um GestureDetector, permitindo ações ao toque. Ao clicar em um item, o aplicativo redireciona para a tela de detalhes daquele enredo específico.
 
 O design da tela mantém um padrão visual consistente com o aplicativo, utilizando a paleta de cores principal do tema (verde escuro e branco) e enfatizando a simplicidade e usabilidade para o público-alvo.
+
+# Tela ViewCenario
+
+![ViewCenario](https://github.com/user-attachments/assets/78e9b23d-4893-49b2-8bbd-b9d71b8f4348)
+
+O código define a tela MenuScreenCenario, parte do aplicativo Sapinhos Sapecas, que exibe uma lista de cenários organizados em formato de grade. A tela é implementada como um StatefulWidget, utilizando uma lista de objetos Cenario obtida pela função getCenarios(). Cada item da lista é apresentado como um card em um GridView.builder, com proporções ajustadas para largura e altura (1.8). A grade é configurada para uma única coluna, com espaçamentos uniformes de 8px entre os itens.
+
+A tela possui uma barra de navegação inferior personalizada, implementada por meio do widget CustomBottomNavigationBar, que permite alternar entre as seções do app: Personagens, Cenários e Enredos. O índice da aba selecionada é gerenciado pela variável _selectedIndex, e a função _onItemTapped manipula a navegação para as telas correspondentes utilizando Navigator.push. Quando a aba de Cenários é selecionada, nenhuma ação adicional é realizada, pois o usuário já está nessa seção.
+
+A interface também conta com uma AppBar estilizada, que inclui um botão de retorno à tela principal (MainApp) utilizando Navigator.pushAndRemoveUntil, removendo as rotas anteriores da pilha de navegação. Cada card de cenário é criado pelo componente CharacterItem, que exibe uma imagem (imgUrl) com bordas arredondadas. Os cards são interativos, respondendo ao toque do usuário para abrir detalhes do cenário correspondente através do CharacterDetailScreenCenario. Essa organização proporciona uma experiência de navegação fluida e intuitiva, alinhada ao design temático do aplicativo.
