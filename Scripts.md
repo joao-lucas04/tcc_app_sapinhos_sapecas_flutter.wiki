@@ -1,3 +1,5 @@
+# Tela Main (Principal)
+
 ![main](https://github.com/user-attachments/assets/7d7d7288-8065-42ec-b00b-eea773a613e9)
-# Explicação
+
 Este script é responsável pela tela inicial do aplicativo "Sapinhos Sapecas", desenvolvido em Flutter. Ele utiliza um carrossel de imagens que alterna automaticamente a cada 7 segundos, graças ao uso de um PageView combinado com um Timer para criar transições suaves entre as imagens. A tela possui uma sobreposição escura para destacar o conteúdo principal, incluindo um texto central que orienta o usuário a "arrastar para cima" para navegar para outra tela, o Menu de Personagens. Essa navegação é implementada com um gesto de arrastar (swipe), utilizando um efeito de transição de deslizamento suave (SlideTransition). O design também inclui um gradiente no rodapé, melhorando a estética geral. Esse script combina funcionalidades interativas e visuais para oferecer uma experiência inicial imersiva e intuitiva aos usuários do aplicativo.
