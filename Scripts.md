@@ -3,7 +3,7 @@
 ![main](https://github.com/user-attachments/assets/7d7d7288-8065-42ec-b00b-eea773a613e9)
 
 Este script é responsável pela tela inicial do aplicativo "Sapinhos Sapecas", desenvolvido em Flutter. Ele utiliza um carrossel de imagens que alterna automaticamente a cada 7 segundos, graças ao uso de um PageView combinado com um Timer para criar transições suaves entre as imagens. A tela possui uma sobreposição escura para destacar o conteúdo principal, incluindo um texto central que orienta o usuário a "arrastar para cima" para navegar para outra tela, o Menu de Personagens. Essa navegação é implementada com um gesto de arrastar (swipe), utilizando um efeito de transição de deslizamento suave (SlideTransition). O design também inclui um gradiente no rodapé, melhorando a estética geral. Esse script combina funcionalidades interativas e visuais para oferecer uma experiência inicial imersiva e intuitiva aos usuários do aplicativo.
-
+<br>
 # Tela ViewPersonagem
 
 ![ViewPersonagem](https://github.com/user-attachments/assets/cf4cc8db-9ee2-40a8-97ab-8b835d12e871)
@@ -17,7 +17,7 @@ Na parte inferior, a tela inclui uma barra de navegação personalizada (CustomB
 A AppBar personalizada no topo da tela exibe o título "Personagens" e inclui um botão para retornar à tela inicial do aplicativo. O botão utiliza Navigator.pushAndRemoveUntil para limpar a pilha de telas e garantir que o usuário volte diretamente para a tela inicial.
 
 O código combina interatividade, organização visual e navegação fluida, proporcionando uma experiência intuitiva para os usuários explorarem os personagens do jogo.
-
+<br>
 # Tela ViewEnredo
 
 ![ViewEnredo](https://github.com/user-attachments/assets/0eb74cec-bbc0-403c-a06f-d1408f6a53cf)
@@ -33,7 +33,7 @@ A AppBar inclui um botão de voltar (IconButton) que permite retornar à tela pr
 Cada item do grid (CharacterItem) é estilizado com bordas arredondadas e exibe uma imagem a partir de uma URL. O componente também é envolvido por um GestureDetector, permitindo ações ao toque. Ao clicar em um item, o aplicativo redireciona para a tela de detalhes daquele enredo específico.
 
 O design da tela mantém um padrão visual consistente com o aplicativo, utilizando a paleta de cores principal do tema (verde escuro e branco) e enfatizando a simplicidade e usabilidade para o público-alvo.
-
+<br>
 # Tela ViewCenario
 
 ![ViewCenario](https://github.com/user-attachments/assets/78e9b23d-4893-49b2-8bbd-b9d71b8f4348)
